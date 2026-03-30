@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">自动点击</string>
+    <string name="accessibility_service_label">自动点击无障碍服务</string>
+    <string name="accessibility_service_description">用于按保存坐标模拟点击手势。</string>
+    <string name="notification_channel_name">自动点击任务</string>
+    <string name="notification_channel_description">保持自动点击前台服务运行</string>
+    <string name="notification_title">自动点击运行中</string>
+    <string name="notification_content">前台服务正在按配置频率执行点击。</string>
+    <string name="notification_pause">暂停</string>
+</resources>
